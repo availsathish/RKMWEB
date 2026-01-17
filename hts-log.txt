@@ -1,0 +1,33 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 17 Jan 2026 17:23:18 at https://www.globalairjetspares.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.globalairjetspares.com/ -O1 "G:\WEBSITE" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+17:30:00	Warning: 	Retry after error 409 (Conflict) at link https://www.globalairjetspares.com/contact.php (from https://www.globalairjetspares.com/)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/reeds.php (from https://www.globalairjetspares.com/)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/heals_wire.php.php (from https://www.globalairjetspares.com/)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/css/opensans-regular_0-webfont.eot (from https://www.globalairjetspares.com/css/bootstrap.min.css)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/css/opensans-regular_0-webfont.eot? (from https://www.globalairjetspares.com/css/bootstrap.min.css)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/css/opensans-regular_0-webfont.woff2 (from https://www.globalairjetspares.com/css/bootstrap.min.css)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/css/opensans-regular_0-webfont.woff (from https://www.globalairjetspares.com/css/bootstrap.min.css)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/css/opensans-regular_0-webfont.ttf (from https://www.globalairjetspares.com/css/bootstrap.min.css)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/css/opensans-regular_0-webfont.svg (from https://www.globalairjetspares.com/css/bootstrap.min.css)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/img/sticky-book-appointment.png (from https://www.globalairjetspares.com/css/bootstrap.min.css)
+17:30:00	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/img/tel.png (from https://www.globalairjetspares.com/css/bootstrap.min.css)
+17:31:36	Warning: 	Retry after error -4 (Connect Error) at link https://www.globalairjetspares.com/img/picanol (53).jpg (from https://www.globalairjetspares.com/picanol.php)
+17:31:36	Warning: 	Retry after error -4 (Connect Error) at link https://www.globalairjetspares.com/img/picanol (130).jpg (from https://www.globalairjetspares.com/picanol.php)
+17:33:11	Warning: 	Retry after error -4 (Connect Error) at link https://www.globalairjetspares.com/img/toyoto (58).jpg (from https://www.globalairjetspares.com/toyota.php)
+17:34:46	Warning: 	Retry after error -4 (No data (connection closed)) at link https://www.globalairjetspares.com/img/tsudakoma (47).jpg (from https://www.globalairjetspares.com/tsudakoma.php)
+17:34:46	Warning: 	Retry after error -4 (Connect Error) at link https://www.globalairjetspares.com/img/tsudakoma (200).jpg (from https://www.globalairjetspares.com/tsudakoma.php)
+17:34:46	Warning: 	Retry after error 409 (Conflict) at link https://www.globalairjetspares.com/contact.php (from https://www.globalairjetspares.com/)
+17:35:04	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/img/picanol (5238).jpg (from https://www.globalairjetspares.com/picanol2.php)
+17:36:38	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/img/toyoto (5238).jpg (from https://www.globalairjetspares.com/toyota2.php)
+17:37:33	Error: 	"Read error when decompressing" (-1) at link https://www.globalairjetspares.com/img/tsudakoma (5238).jpg (from https://www.globalairjetspares.com/tsudakoma2.php)
+17:37:33	Error: 	"Conflict" (409) after 2 retries at link https://www.globalairjetspares.com/contact.php (from https://www.globalairjetspares.com/)
+17:37:33	Warning: 	Retry after error -4 (No data (connection closed)) at link https://www.globalairjetspares.com/img/picanol (628).jpg (from https://www.globalairjetspares.com/picanol3.php)
+
+HTTrack Website Copier/3.49-2 mirror complete in 15 minutes 16 seconds : 2598 links scanned, 2575 files written (13256066 bytes overall) [13245192 bytes received at 14459 bytes/sec], 788127 bytes transferred using HTTP compression in 35 files, ratio 17%, 52.9 requests per connection
+(14 errors, 8 warnings, 0 messages)
